@@ -518,7 +518,7 @@
         },
         {
           "uuid": "eb8dc363-cfe3-4e8a-a6c4-57c44848e47d",
-          "icon": "lucide-clipboard-copy",
+          "icon": "lucide-copy",
           "label": "",
           "tooltip": "Copy",
           "hasCommand": false,
@@ -558,7 +558,7 @@
         },
         {
           "uuid": "bb7abf70-81e9-4aeb-a15f-cc5a443920fd",
-          "icon": "lucide-clipboard-paste",
+          "icon": "lucide-clipboard-check",
           "label": "",
           "tooltip": "Paste",
           "hasCommand": false,
@@ -711,7 +711,7 @@
           "hasCommand": false,
           "icon": "arrow-left",
           "inGallery": false,
-          "label": "Back",
+          "label": "",
           "link": "",
           "linkAttr": {
             "commandCheck": true,
@@ -746,7 +746,7 @@
           "hasCommand": false,
           "icon": "arrow-right",
           "inGallery": false,
-          "label": "Forward",
+          "label": "",
           "link": "",
           "linkAttr": {
             "commandCheck": true,
@@ -766,6 +766,124 @@
             },
             "mobile": {
               "components": []
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "b6a474e0-dfd0-405f-b046-61d197746b4c",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "f49a6030-19ae-4a27-b940-c38c4cb8cd0e",
+          "hasCommand": false,
+          "icon": "arrow-up-to-line",
+          "inGallery": false,
+          "label": "",
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "javascript"
+          },
+          "plugin": "",
+          "scriptConfig": {
+            "expression": "ntb.app.workspace.activeLeaf?.view.currentMode.applyScroll(1);",
+            "pluginFunction": "evaluate"
+          },
+          "tooltip": "Jump to top",
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e0691735-d942-4ef5-961b-c520c62710a1",
+          "hasCommand": false,
+          "icon": "arrow-down-to-line",
+          "inGallery": false,
+          "label": "",
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "javascript"
+          },
+          "plugin": "",
+          "scriptConfig": {
+            "expression": "const {editor, currentMode} = ntb.app.workspace.activeLeaf?.view; currentMode.applyScroll(editor.lineCount()-1);",
+            "pluginFunction": "evaluate"
+          },
+          "tooltip": "Jump to bottom",
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
             },
             "tablet": {
               "components": [
@@ -1126,7 +1244,7 @@
           }
         }
       },
-      "updated": "2026-10-14T08:10:15.219Z"
+      "updated": "2026-11-12T05:53:53.321Z"
     },
     {
       "uuid": "c67b2bda-c8af-48a6-8d7d-e58b1cdf3a46",
@@ -2649,6 +2767,42 @@
           }
         },
         {
+          "uuid": "cec4b9dd-6912-45ff-ab4c-c5c71d89800b",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
           "uuid": "c545ed88-cc62-4c1c-8c12-b6860ca8c960",
           "icon": "lucide-image",
           "label": "Cover",
@@ -2686,6 +2840,82 @@
           "scriptConfig": {
             "pluginFunction": "evaluate",
             "expression": "\nconst app = ntb.app;\nconst note = app.workspace.getActiveFile();\n\nif (!note || note.extension !== \"md\") {\n  new Notice(\"請先開啟一篇筆記\");\n} else {\n  // 取得目前的 Cover\n  const rawCover = ntb.getProperty(\"cover\");\n  const currentCover = String(rawCover ?? \"\").trim();\n\n  // 取得 Vault 中的圖片\n  const extensions = new Set([\n    \"png\", \"jpg\", \"jpeg\", \"webp\", \"gif\", \"svg\", \"avif\"\n  ]);\n\n  const images = app.vault.getFiles()\n    .filter(file =>\n      extensions.has(file.extension.toLowerCase())\n    );\n\n  // 建立選單\n  const entries = [];\n\n  if (currentCover) {\n    entries.push(\n      {\n        label: \"📋 Copy Current Cover\",\n        value: { type: \"copy\" }\n      },\n      {\n        label: \"🗑️ Remove Cover\",\n        value: { type: \"remove\" }\n      }\n    );\n  }\n\n  // 將圖片加入選單\n  for (const file of images) {\n    entries.push({\n      label: file.path,\n      value: { type: \"image\", file }\n    });\n  }\n\n  // 顯示選單\n  const selected = await ntb.suggester(\n    entries.map(item => item.label),\n    entries.map(item => item.value),\n    {\n      label: currentCover\n        ? `目前的 Cover：\\`${currentCover}\\``\n        : \"目前的 Cover：尚未設定\",\n      placeholder: \"搜尋 Cover 圖片或選擇操作...\",\n      limit: 50,\n      rendermd: false,\n      class: \"march-cover-picker\"\n    }\n  );\n\n  if (selected?.type === \"copy\") {\n    // 複製目前的 Cover\n    await activeWindow.navigator.clipboard.writeText(\n      currentCover\n    );\n\n    new Notice(\"Cover 已複製到剪貼簿\");\n\n  } else if (selected?.type === \"remove\") {\n    // 移除 Cover Property，不刪除圖片\n    await ntb.setProperty(\"cover\", null);\n\n    new Notice(\"Cover 已移除\");\n\n  } else if (selected?.type === \"image\") {\n    // 設定新 Cover\n    const file = selected.file;\n\n    const link = app.metadataCache.fileToLinktext(\n      file,\n      note.path\n    );\n\n    await ntb.setProperty(\"cover\", `[[${link}]]`);\n\n    new Notice(`Cover 已更新：${file.name}`);\n  }\n}\n"
+          }
+        },
+        {
+          "uuid": "e79a391f-90f6-4476-9d46-5758eac73be0",
+          "icon": "lucide-image",
+          "label": "Images",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "javascript"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          },
+          "scriptConfig": {
+            "pluginFunction": "evaluate",
+            "expression": "\nconst app = ntb.app;\nconst O = ntb.o;\nconst note = app.workspace.getActiveFile();\n\nif (!note || note.extension !== \"md\") {\n  new O.Notice(\"請先開啟一篇 Markdown 筆記\");\n  return;\n}\n\n// ===== 設定 =====\nconst PROPERTY_NAME = \"gallery\";\n\nconst GALLERY_LANGUAGES = new Set([\n  \"gallery\",\n  \"simple-gallery\",\n  \"obs-gallery\",\n  \"media-gallery\",\n  \"img-gallery\",\n  \"litegal\",\n  \"media-slider\",\n  \"image-layout\",\n  \"mediagallery\"\n]);\n\nconst IMAGE_EXT =\n  /\\.(png|jpe?g|gif|webp|svg|bmp|avif|tiff?|heic)$/i;\n\n// ===== 讀取目前筆記 =====\nconst view = app.workspace.getActiveViewOfType(\n  O.MarkdownView\n);\n\nconst editor =\n  view?.file?.path === note.path ? view.editor : null;\n\nconst content = editor\n  ? editor.getValue()\n  : await app.vault.read(note);\n\nconst found = new Map();\n\n// ===== 偵測圖片 =====\nfunction recordImage(rawValue, origin, line) {\n  const raw = rawValue.trim();\n  const remote = /^https?:\\/\\//i.test(raw);\n\n  const linkpath = remote\n    ? raw\n    : raw.split(\"#\")[0].trim();\n\n  if (!remote && !IMAGE_EXT.test(linkpath)) return;\n\n  let file = null;\n\n  if (!remote) {\n    const resolved =\n      app.metadataCache.getFirstLinkpathDest(\n        linkpath,\n        note.path\n      );\n\n    if (\n      resolved?.extension &&\n      IMAGE_EXT.test(resolved.name)\n    ) {\n      file = resolved;\n    } else {\n      const exact = app.vault.getAbstractFileByPath(\n        linkpath.replace(/^\\//, \"\")\n      );\n\n      if (exact?.extension && IMAGE_EXT.test(exact.name)) {\n        file = exact;\n      }\n    }\n  }\n\n  const path = remote ? raw : (file?.path ?? linkpath);\n  const key =\n    `${remote ? \"url\" : file ? \"file\" : \"missing\"}:${path}`;\n\n  if (!found.has(key)) {\n    found.set(key, {\n      key,\n      path,\n      file,\n      remote,\n      missing: !remote && !file,\n      origins: new Set(),\n      lines: new Set()\n    });\n  }\n\n  found.get(key).origins.add(origin);\n  found.get(key).lines.add(line);\n}\n\nfunction scanLine(line, origin, lineNumber) {\n  // Obsidian Wikilinks\n  for (const match of line.matchAll(\n    /!?\\[\\[([^\\]\\r\\n]+)\\]\\]/g\n  )) {\n    recordImage(\n      match[1].split(\"|\")[0],\n      origin,\n      lineNumber\n    );\n  }\n\n  // Markdown Images\n  const md =\n    /!\\[[^\\]\\r\\n]*\\]\\(\\s*(?:<([^>\\r\\n]+)>|([^\\s)\\r\\n]+))(?:\\s+[\"'][^\"'\\r\\n]*[\"'])?\\s*\\)/g;\n\n  for (const match of line.matchAll(md)) {\n    recordImage(\n      match[1] || match[2],\n      origin,\n      lineNumber\n    );\n  }\n}\n\n// ===== 掃描內文及 Gallery Code Blocks =====\nconst lines = content.split(/\\r?\\n/);\nlet frontmatter = false;\nlet fence = null;\n\nfor (let i = 0; i < lines.length; i++) {\n  const line = lines[i];\n  const trimmed = line.replace(/^\\uFEFF/, \"\").trim();\n\n  if (i === 0 && trimmed === \"---\") {\n    frontmatter = true;\n    continue;\n  }\n\n  if (frontmatter) {\n    if (trimmed === \"---\" || trimmed === \"...\") {\n      frontmatter = false;\n    }\n    continue;\n  }\n\n  if (fence) {\n    const close =\n      /^ {0,3}(`{3,}|~{3,})[ \\t]*$/.exec(line);\n\n    if (\n      close &&\n      close[1][0] === fence.marker &&\n      close[1].length >= fence.length\n    ) {\n      fence = null;\n      continue;\n    }\n\n    if (fence.isGallery) {\n      scanLine(\n        line,\n        `Code Block（${fence.language}）`,\n        i + 1\n      );\n    }\n    continue;\n  }\n\n  const open =\n    /^ {0,3}(`{3,}|~{3,})([^\\r\\n]*)$/.exec(line);\n\n  if (open) {\n    const language =\n      (open[2].trim().split(/\\s+/)[0] || \"\").toLowerCase();\n\n    fence = {\n      marker: open[1][0],\n      length: open[1].length,\n      language,\n      isGallery: GALLERY_LANGUAGES.has(language)\n    };\n\n    continue;\n  }\n\n  // 排除一般內文中的單行 Inline Code\n  const prose = line.replace(/(`+)(.*?)\\1/g, \"\");\n  scanLine(prose, \"內文\", i + 1);\n}\n\n// ===== 準備同步資料 =====\nconst entries = [...found.values()];\nconst valid = entries.filter(image => !image.missing);\n\n// 預設勾選所有有效圖片\nconst selection = new Set(\n  valid.map(image => image.key)\n);\n\nconst oldRaw =\n  app.metadataCache.getFileCache(note)\n    ?.frontmatter?.[PROPERTY_NAME];\n\nconst oldValues = Array.isArray(oldRaw)\n  ? oldRaw.map(String)\n  : typeof oldRaw === \"string\"\n    ? [oldRaw]\n    : [];\n\n// 將現有 Property 連結轉成可比較的 ID\nfunction oldKey(value) {\n  const raw = String(value).trim();\n\n  if (/^https?:\\/\\//i.test(raw)) {\n    return `url:${raw}`;\n  }\n\n  const match = /^\\[\\[([^\\]]+)\\]\\]$/.exec(raw);\n  if (!match) return null;\n\n  const name = match[1]\n    .split(\"|\")[0]\n    .split(\"#\")[0]\n    .trim();\n\n  const dest =\n    app.metadataCache.getFirstLinkpathDest(\n      name,\n      note.path\n    );\n\n  return `file:${dest?.path ?? name}`;\n}\n\nconst previouslyIndexed = new Set(\n  oldValues.map(oldKey).filter(Boolean)\n);\n\n\nfunction selectedValues() {\n  return valid\n    .filter(image => selection.has(image.key))\n    .map(image => {\n      if (image.remote) return image.path;\n\n      const linktext = app.metadataCache.fileToLinktext(\n        image.file,\n        note.path,\n        false\n      );\n\n      return `[[${linktext}]]`;\n    });\n}\n\n\n// 將 Vault 圖片轉為可顯示的 URI\nfunction imageUrl(image) {\n  return image.remote\n    ? image.path\n    : app.vault.getResourcePath(image.file);\n}\n\n// ===== 大圖預覽 =====\nfunction showLargePreview(image) {\n  if (image.missing) return;\n\n  const preview = new O.Modal(app);\n\n  preview.onOpen = () => {\n    const el = preview.contentEl;\n    el.empty();\n\n    el.createEl(\"h4\", {\n      text: image.path\n    });\n\n    const img = el.createEl(\"img\");\n\n    img.src = imageUrl(image);\n    img.alt = image.path;\n\n    img.style.cssText = [\n      \"display:block\",\n      \"max-width:100%\",\n      \"max-height:75vh\",\n      \"object-fit:contain\",\n      \"margin:auto\"\n    ].join(\";\");\n\n    img.onerror = () => {\n      img.remove();\n      el.createEl(\"p\", {\n        text: \"圖片無法載入，請檢查檔案或網址。\"\n      });\n    };\n  };\n\n  preview.open();\n}\n\n// ===== 選取圖片與縮圖視窗 =====\nconst confirmedValues = await new Promise(resolve => {\n  const modal = new O.Modal(app);\n  let answer = null;\n\n  modal.onOpen = () => {\n    const el = modal.contentEl;\n    el.empty();\n\n    modal.modalEl.style.width = \"min(900px, 94vw)\";\n\n    el.createEl(\"h3\", {\n      text: \"Scan & Sync Gallery References\"\n    });\n\n    el.createEl(\"p\", {\n      text:\n        `共找到 ${entries.length} 張不重複圖片；` +\n        `${valid.length} 張可選。`\n    });\n\n    const description = el.createEl(\"p\", {\n      text:\n        `僅掃描一般內文及 Gallery Code Block。` +\n        `勾選的圖片將取代 ${PROPERTY_NAME} Property` +\n        `（原有 ${oldValues.length} 筆）。`\n    });\n\n    description.style.color = \"var(--text-muted)\";\n\n    // ===== 工具列 =====\n    const tools = el.createDiv();\n\n    tools.style.cssText = [\n      \"display:flex\",\n      \"align-items:center\",\n      \"gap:8px\",\n      \"flex-wrap:wrap\",\n      \"margin:12px 0\"\n    ].join(\";\");\n\n    const all = tools.createEl(\"button\", {\n      text: \"全選\"\n    });\n\n    const none = tools.createEl(\"button\", {\n      text: \"取消全選\"\n    });\n\n    const existing = tools.createEl(\"button\", {\n      text: \"僅選已有索引\"\n    });\n\n    const count = tools.createEl(\"span\");\n\n    count.style.cssText = [\n      \"margin-left:auto\",\n      \"color:var(--text-muted)\",\n      \"font-size:var(--font-small)\"\n    ].join(\";\");\n\n    // ===== 圖片縮圖網格 =====\n    const cards = el.createDiv();\n\n    cards.style.cssText = [\n      \"display:grid\",\n      \"grid-template-columns:repeat(auto-fill,minmax(150px,1fr))\",\n      \"gap:10px\",\n      \"max-height:50vh\",\n      \"overflow-y:auto\",\n      \"padding:4px\",\n      \"margin:8px 0\"\n    ].join(\";\");\n\n    const checkboxes = new Map();\n\n    function refresh() {\n      for (const [key, cb] of checkboxes) {\n        cb.checked = selection.has(key);\n      }\n\n      const values = selectedValues();\n\n      count.textContent =\n        `已選 ${values.length} / ${valid.length}`;\n\n      save.textContent = values.length\n        ? `同步 ${values.length} 張`\n        : \"清空 gallery\";\n\n      save.disabled =\n        !values.length && !oldValues.length;\n\n      info.textContent = values.length\n        ? \"只會同步勾選的項目；未勾選的舊索引會被移除。\"\n        : oldValues.length\n          ? \"目前沒有勾選圖片。確認後將刪除 gallery Property。\"\n          : \"目前沒有勾選圖片。\";\n    }\n\n    // ===== 建立每張圖片卡片 =====\n    for (const image of entries) {\n      const card = cards.createDiv();\n\n      card.style.cssText = [\n        \"border:1px solid var(--background-modifier-border)\",\n        \"border-radius:8px\",\n        \"padding:8px\",\n        \"min-width:0\"\n      ].join(\";\");\n\n      const picture = card.createDiv();\n\n      picture.style.cssText = [\n        \"height:120px\",\n        \"background:var(--background-secondary)\",\n        \"border-radius:6px\",\n        \"display:flex\",\n        \"align-items:center\",\n        \"justify-content:center\",\n        \"overflow:hidden\",\n        \"margin-bottom:8px\"\n      ].join(\";\");\n\n      // 顯示圖片\n      if (!image.missing) {\n        const img = picture.createEl(\"img\");\n\n        img.src = imageUrl(image);\n        img.alt = image.path;\n        img.loading = \"lazy\";\n        img.title = \"點擊放大預覽\";\n\n        img.style.cssText = [\n          \"width:100%\",\n          \"height:100%\",\n          \"object-fit:contain\",\n          \"cursor:zoom-in\"\n        ].join(\";\");\n\n        img.addEventListener(\"click\", () =>\n          showLargePreview(image)\n        );\n\n        img.onerror = () => {\n          picture.empty();\n\n          const error = picture.createEl(\"span\", {\n            text: \"無法預覽\"\n          });\n\n          error.style.color = \"var(--text-muted)\";\n        };\n      } else {\n        const missing = picture.createEl(\"span\", {\n          text: \"找不到圖片\"\n        });\n\n        missing.style.color = \"var(--text-error)\";\n      }\n\n      // ===== 選取框 =====\n      const label = card.createEl(\"label\");\n\n      label.style.cssText = [\n        \"display:flex\",\n        \"align-items:flex-start\",\n        \"gap:6px\",\n        \"cursor:pointer\"\n      ].join(\";\");\n\n      const checkbox = label.createEl(\"input\");\n\n      checkbox.type = \"checkbox\";\n      checkbox.checked = selection.has(image.key);\n      checkbox.disabled = image.missing;\n\n      if (!image.missing) {\n        checkboxes.set(image.key, checkbox);\n      }\n\n      checkbox.addEventListener(\"change\", () => {\n        if (checkbox.checked) {\n          selection.add(image.key);\n        } else {\n          selection.delete(image.key);\n        }\n        refresh();\n      });\n\n      const name = label.createEl(\"span\", {\n        text: image.path.split(\"/\").pop()\n      });\n\n      name.style.cssText = [\n        \"font-size:var(--font-small)\",\n        \"overflow-wrap:anywhere\"\n      ].join(\";\");\n\n      name.title = image.path;\n\n      // ===== 來源與行數 =====\n      const origin = card.createDiv({\n        text:\n          `來源：${[...image.origins].join(\"、\")}`\n      });\n\n      origin.style.cssText = [\n        \"font-size:var(--font-smallest)\",\n        \"color:var(--text-muted)\",\n        \"margin-top:5px\",\n        \"overflow-wrap:anywhere\"\n      ].join(\";\");\n\n      const line = card.createDiv({\n        text: `行數：${[...image.lines].join(\", \")}`\n      });\n\n      line.style.cssText = [\n        \"font-size:var(--font-smallest)\",\n        \"color:var(--text-muted)\"\n      ].join(\";\");\n\n      // ===== 索引狀態 =====\n      const status = card.createDiv({\n        text: image.missing\n          ? \"找不到檔案，不可選\"\n          : previouslyIndexed.has(image.key)\n            ? \"已在 gallery\"\n            : \"尚未加入 gallery\"\n      });\n\n      status.style.cssText = [\n        \"font-size:var(--font-smallest)\",\n        \"margin-top:3px\",\n        `color:${\n          image.missing\n            ? \"var(--text-error)\"\n            : \"var(--text-muted)\"\n        }`\n      ].join(\";\");\n    }\n\n    if (!entries.length) {\n      cards.createEl(\"p\", {\n        text: \"目前沒有找到圖片。\"\n      });\n    }\n\n    // ===== 批次選取 =====\n    all.addEventListener(\"click\", () => {\n      selection.clear();\n\n      for (const image of valid) {\n        selection.add(image.key);\n      }\n\n      refresh();\n    });\n\n    none.addEventListener(\"click\", () => {\n      selection.clear();\n      refresh();\n    });\n\n    existing.addEventListener(\"click\", () => {\n      selection.clear();\n\n      for (const image of valid) {\n        if (previouslyIndexed.has(image.key)) {\n          selection.add(image.key);\n        }\n      }\n\n      refresh();\n    });\n\n    // ===== 確認區 =====\n    const info = el.createEl(\"p\");\n\n    info.style.cssText = [\n      \"font-size:var(--font-small)\",\n      \"color:var(--text-muted)\"\n    ].join(\";\");\n\n    const actions = el.createDiv();\n\n    actions.style.cssText = [\n      \"display:flex\",\n      \"justify-content:flex-end\",\n      \"gap:8px\",\n      \"margin-top:12px\"\n    ].join(\";\");\n\n    const cancel = actions.createEl(\"button\", {\n      text: \"取消\"\n    });\n\n    cancel.addEventListener(\"click\", () =>\n      modal.close()\n    );\n\n    const save = actions.createEl(\"button\", {\n      text: \"同步\"\n    });\n\n    save.addClass(\"mod-cta\");\n\n    save.addEventListener(\"click\", () => {\n      answer = selectedValues();\n      modal.close();\n    });\n\n    refresh();\n  };\n\n  modal.onClose = () => {\n    modal.contentEl.empty();\n    resolve(answer);\n  };\n\n  modal.open();\n});\n\nif (confirmedValues === null) return;\n\n// ===== 檢查筆記是否被修改 =====\nif (editor && editor.getValue() !== content) {\n  new O.Notice(\n    \"筆記內容已改變，請重新掃描再同步。\",\n    6000\n  );\n  return;\n}\n\nif ((await app.vault.read(note)) !== content) {\n  new O.Notice(\n    \"磁碟上的筆記內容與掃描時不同，請儲存後重新執行。\",\n    6000\n  );\n  return;\n}\n\n// ===== 檢查是否需要同步 =====\nif (\n  JSON.stringify(oldValues) ===\n  JSON.stringify(confirmedValues)\n) {\n  new O.Notice(\n    \"gallery 已經是選取的內容，沒有需要更新的項目。\"\n  );\n  return;\n}\n\n// ===== 寫入 gallery Property =====\ntry {\n  await app.fileManager.processFrontMatter(\n    note,\n    fm => {\n      if (confirmedValues.length) {\n        fm[PROPERTY_NAME] = confirmedValues;\n      } else {\n        delete fm[PROPERTY_NAME];\n      }\n    }\n  );\n\n  new O.Notice(\n    `已將 ${confirmedValues.length} 張圖片` +\n    `同步到 ${PROPERTY_NAME} Property。`\n  );\n} catch (err) {\n  console.error(\"Gallery sync failed\", err);\n\n  new O.Notice(\n    `gallery 同步失敗：${err.message || err}`,\n    8000\n  );\n}\n"
+          }
+        },
+        {
+          "uuid": "c869b52e-25d3-48d3-b57e-3bca0e9271a2",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
           }
         },
         {
@@ -2831,7 +3061,7 @@
           }
         }
       },
-      "updated": "2026-11-06T06:55:57.389Z"
+      "updated": "2026-11-17T04:30:42.367Z"
     },
     {
       "uuid": "d4085830-fd38-41bb-9c62-a90f5d090811",

@@ -1,0 +1,9 @@
+{
+	"id": "sfb-click-image-to-zoom",
+	"name": "Click Image to Zoom",
+	"version": "1.0.4",
+	"minAppVersion": "1.0.0",
+	"description": "Click any image in your notes to open it in a full-size zoomable modal. Supports scroll-to-zoom, drag-to-pan, and per-note frontmatter control.",
+	"author": "saltyfireball",
+	"isDesktopOnly": false
+}

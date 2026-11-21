@@ -304,7 +304,8 @@
       "workspaces:Manage workspace layouts": true,
       "calendar-note-view:Open Sidebar Calendar": false,
       "pexels-banner:🚩 Pixel Banner Menu": false,
-      "notebook-navigator:Notebook Navigator": false
+      "notebook-navigator:Notebook Navigator": false,
+      "mediaviewer:Open media viewer": false
     }
   },
   "active": "3df60d295b37115c",

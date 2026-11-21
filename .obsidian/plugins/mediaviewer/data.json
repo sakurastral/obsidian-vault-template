@@ -1,0 +1,17 @@
+{
+  "showImageInfo": false,
+  "allowMediaDeletion": true,
+  "autoOpenFirstImage": false,
+  "openMediaBrowserOnClick": false,
+  "disableClickToOpenMediaOnGallery": true,
+  "muteVideoOnOpen": true,
+  "galleryGridSize": "medium",
+  "galleryGridSizeSmall": 100,
+  "galleryGridSizeMedium": 150,
+  "galleryGridSizeLarge": 200,
+  "itemsPerPage": 8,
+  "insertAtEnd": true,
+  "displayOriginalSize": false,
+  "autoPlayInterval": 0,
+  "galleryWaterfall": false
+}
