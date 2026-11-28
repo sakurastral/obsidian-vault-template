@@ -44,8 +44,8 @@
         {
           "key": "cover",
           "showInNavigation": true,
-          "showInList": false,
-          "showInFileMenu": false
+          "showInList": true,
+          "showInFileMenu": true
         },
         {
           "key": "cover_y",
@@ -282,7 +282,11 @@
           "showInFileMenu": false
         }
       ],
-      "hiddenFolders": [],
+      "hiddenFolders": [
+        "/Task",
+        "/Journal",
+        "/Calendar"
+      ],
       "descendantExcludedFolders": [],
       "hiddenTags": [],
       "hiddenFileNames": [],
@@ -407,9 +411,42 @@
   "colorIconOnly": false,
   "dateFormat": "YYYY / MM / DD",
   "timeFormat": "h:mm a",
-  "calendarTemplateFolder": "",
-  "templateEngine": "templater",
-  "folderTemplates": {},
+  "calendarTemplateFolder": "Assets/Template",
+  "templateEngine": "automatic",
+  "folderTemplates": {
+    "Inbox": {
+      "template": "Assets/Template/Files/Add New Note.md",
+      "includeSubfolders": true
+    },
+    "Knowledge": {
+      "template": "Assets/Template/Files/Add New Note.md",
+      "includeSubfolders": true
+    },
+    "Project": {
+      "template": "Assets/Template/Files/Add New Note.md",
+      "includeSubfolders": true
+    },
+    "Nexus": {
+      "template": "Assets/Template/Files/Add New Nexus.md",
+      "includeSubfolders": true
+    },
+    "Nexus/Categories": {
+      "template": "Assets/Template/Files/Add New Category.md",
+      "includeSubfolders": true
+    },
+    "Task": {
+      "template": "Assets/Template/Files/Add New Task.md",
+      "includeSubfolders": true
+    },
+    "Journal": {
+      "template": "Assets/Template/Files/Add Daily Note.md",
+      "includeSubfolders": true
+    },
+    "Calendar": {
+      "template": "Assets/Template/Files/Add New Event.md",
+      "includeSubfolders": true
+    }
+  },
   "showFolderTemplateIcons": true,
   "templateCommands": [],
   "confirmBeforeDelete": true,
@@ -476,9 +513,9 @@
   "includeDescendantNotes": true,
   "defaultFolderSort": "modified-desc",
   "defaultFolderSortPropertyKey": "",
-  "propertySortKey": "",
+  "propertySortKey": "sort-order",
   "propertyGroupKey": "",
-  "propertySortSecondary": "title",
+  "propertySortSecondary": "created",
   "manualSortPropertyKey": "sort_index",
   "manualSortGroupHeaderProperty": "group_header",
   "manualSortNewNotePlacement": "below-selected-note",
@@ -774,20 +811,20 @@
     ]
   },
   "customVaultName": "",
-  "pinnedNotes": {
-    "Project/Python 100 Days/NOTE｜Python 學習地圖.md": {
-      "folder": true,
-      "tag": false,
-      "property": false
-    }
-  },
+  "pinnedNotes": {},
   "fileIcons": {},
   "fileColors": {},
   "fileBackgroundColors": {},
   "folderIcons": {},
   "folderColors": {},
   "folderBackgroundColors": {},
-  "folderSortOverrides": {},
+  "folderSortOverrides": {
+    "Calendar": "filename-desc",
+    "Atlas": {
+      "option": "property-asc",
+      "propertyKey": "sort-order"
+    }
+  },
   "folderTreeSortOverrides": {},
   "folderChildOrder": {
     "/": [
@@ -848,7 +885,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "3.5.1",
+  "lastShownVersion": "3.5.3",
   "rootTagOrder": [],
   "rootPropertyOrder": []
 }

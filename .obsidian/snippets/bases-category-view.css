@@ -1,0 +1,279 @@
+/* ========================================
+   Bases — Category Overview
+   ======================================== */
+
+/* Hide property labels */
+[data-view-name="Category Overview"]
+.bases-cards-label {
+  display: none !important;
+}
+
+/* Hide spacer properties */
+[data-view-name="Category Overview"]
+.bases-cards-property[data-property^="formula.overview-spacer"] {
+  display: none !important;
+}
+
+/* Allow HTML content to extend beyond its property row */
+[data-view-name="Category Overview"]
+.bases-cards-property[data-property="formula.overview-content"],
+[data-view-name="Category Overview"]
+.bases-cards-property[data-property="formula.overview-content"]
+:is(.bases-cards-line, .bases-rendered-value) {
+  overflow: visible !important;
+  white-space: normal !important;
+}
+
+/* ========================================
+   Category Overview — Configuration
+   ======================================== */
+
+.category-overview-content {
+  /* ── Typography ── */
+  --overview-font-family: var(--font-interface);
+  --overview-folder-size: var(--font-ui-small);
+  --overview-description-size: var(--font-ui-medium);
+  --overview-status-size: var(--font-ui-small);
+  --overview-category-size: var(--font-ui-small);
+
+  --overview-status-weight: var(--font-medium);
+  --overview-category-weight: var(--tag-weight, var(--font-normal));
+
+  --overview-line-height: var(--line-height-normal);
+  --overview-tag-line-height: var(--line-height-tight);
+
+  /* ── Colors ── */
+  --overview-folder-color: var(--text-muted);
+  --overview-description-color: var(--text-normal);
+
+  --overview-status-color: var(--text-normal);
+  --overview-status-background: var(--background-modifier-hover);
+
+  --overview-category-color: var(--tag-color);
+  --overview-category-background: var(--tag-background);
+
+  /* ── Layout ── */
+  --overview-content-gap: var(--size-4-2);
+  --overview-tag-gap: var(--size-4-1);
+  --overview-description-lines: 3;
+
+  /* ── Status Style ── */
+  --overview-status-padding-x: var(--size-4-2);
+  --overview-status-padding-y: var(--size-2-1);
+  --overview-status-radius: var(--radius-s);
+
+  /* ── Category Style ── */
+  --overview-category-padding-x: var(--size-4-2);
+  --overview-category-padding-y: var(--size-2-1);
+  --overview-category-radius: var(--tag-radius);
+
+  /* ── Display Order ── */
+  --overview-order-status: 1;
+  --overview-order-folder: 2;
+  --overview-order-description: 3;
+  --overview-order-categories: 4;
+
+  /* ── Group Badge ── */
+  --overview-group-badge-size: var(--font-ui-small);
+  --overview-group-badge-weight: var(--font-medium);
+  --overview-group-badge-radius: var(--radius-s);
+
+  --overview-group-badge-padding-x: var(--size-4-2);
+  --overview-group-badge-padding-y: var(--size-2-1);
+
+  --overview-group-subcategory-color: var(--color-purple);
+  --overview-group-direct-color: var(--color-blue);
+  --overview-group-indirect-color: var(--color-green);
+
+  --overview-order-group: 0;
+
+  /* ── Category Overflow ── */
+  --overview-category-more-color: var(--text-muted);
+  --overview-category-more-background: var(--background-modifier-hover);
+  --overview-category-more-weight: var(--font-medium);
+}
+
+
+/* ========================================
+   Category Overview — Content Container
+   ======================================== */
+
+.category-overview-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--overview-content-gap);
+
+  width: 100%;
+  box-sizing: border-box;
+
+  font-family: var(--overview-font-family);
+  color: var(--text-normal);
+  line-height: var(--overview-line-height);
+}
+
+
+/* ========================================
+   Category Overview — Status
+   ======================================== */
+
+.category-overview-status {
+  order: var(--overview-order-status);
+
+  align-self: flex-start;
+
+  font-size: var(--overview-status-size);
+  font-weight: var(--overview-status-weight);
+
+  color: var(--overview-status-color);
+  background: var(--overview-status-background);
+
+  padding:
+    var(--overview-status-padding-y)
+    var(--overview-status-padding-x);
+
+  border-radius: var(--overview-status-radius);
+}
+
+
+/* ========================================
+   Category Overview — Folder
+   ======================================== */
+
+.category-overview-folder {
+  order: var(--overview-order-folder);
+
+  font-size: var(--overview-folder-size);
+  color: var(--overview-folder-color);
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* ========================================
+   Category Overview — Description
+   ======================================== */
+
+.category-overview-description {
+  order: var(--overview-order-description);
+
+  font-size: var(--overview-description-size);
+  color: var(--overview-description-color);
+  line-height: var(--overview-line-height);
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--overview-description-lines);
+  overflow: hidden;
+}
+
+
+/* ========================================
+   Category Overview — Categories
+   ======================================== */
+
+.category-overview-categories {
+  order: var(--overview-order-categories);
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--overview-tag-gap);
+}
+
+
+/* ========================================
+   Category Overview — Category Tag
+   ======================================== */
+
+.category-overview-tag {
+  font-size: var(--overview-category-size);
+  font-weight: var(--overview-category-weight);
+  line-height: var(--overview-tag-line-height);
+
+  color: var(--overview-category-color);
+  background: var(--overview-category-background);
+
+  padding:
+    var(--overview-category-padding-y)
+    var(--overview-category-padding-x);
+
+  border-radius: var(--overview-category-radius);
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+/* ========================================
+   Category Overview — Group Configuration
+   ======================================== */
+
+[data-view-name="Category Overview"] {
+  /* Typography */
+  --overview-group-font-size: var(--font-ui-medium);
+  --overview-group-font-weight: var(--font-semibold);
+
+  /* Colors */
+  --overview-group-color: var(--text-normal);
+  --overview-group-background: var(--background-secondary);
+  --overview-group-border-color: var(--interactive-accent);
+
+  /* Layout */
+  --overview-group-border-width: 4px;
+  --overview-group-radius: var(--radius-m);
+
+  /* Native Bases group padding */
+  --bases-cards-group-padding: var(--size-4-4);
+}
+
+/* ========================================
+   Category Overview — Group Badge
+   ======================================== */
+
+.category-overview-group-badge {
+  order: var(--overview-order-group);
+  align-self: flex-start;
+
+  font-size: var(--overview-group-badge-size);
+  font-weight: var(--overview-group-badge-weight);
+
+  padding:
+    var(--overview-group-badge-padding-y)
+    var(--overview-group-badge-padding-x);
+
+  border-radius: var(--overview-group-badge-radius);
+
+  color: var(--group-color);
+
+  background-color: color-mix(
+    in srgb,
+    var(--group-color) 15%,
+    transparent
+  );
+}
+
+.category-overview-group-badge.group-subcategory {
+  --group-color: var(--overview-group-subcategory-color);
+}
+
+.category-overview-group-badge.group-direct {
+  --group-color: var(--overview-group-direct-color);
+}
+
+.category-overview-group-badge.group-indirect {
+  --group-color: var(--overview-group-indirect-color);
+}
+
+/* ========================================
+   Category Overview — More Categories
+   ======================================== */
+
+.category-overview-tag-more {
+  color: var(--overview-category-more-color);
+  background: var(--overview-category-more-background);
+  font-weight: var(--overview-category-more-weight);
+}

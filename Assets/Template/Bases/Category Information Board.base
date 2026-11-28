@@ -1,0 +1,161 @@
+filters:
+  and:
+    - '!file.folder.startsWith("Assets")'
+formulas:
+  CategoryRelation: |-
+    if(
+      list(note.parent).contains(link(this.file.path)),
+      "Sub Categories",
+      if(
+        list(note.categories).contains(link(this.file.path)),
+        "Category Notes",
+        if(
+          list(note.categories)
+            .filter(value != null)
+            .filter(value.isType("link"))
+            .map(value.asFile())
+            .filter(value != null)
+            .filter(
+              list(value.properties.parent)
+                .contains(link(this.file.path))
+            ).length > 0,
+          "Sub Categories' Notes",
+          null
+        )
+      )
+    )
+  fallback-cover: |-
+    if(
+      note.cover,
+      note.cover,
+      link("Deck.gl-1759220093779.png")
+    )
+  overview-spacer-1: '""'
+  overview-spacer-2: '""'
+  overview-spacer-3: '""'
+  overview-spacer-4: '""'
+  overview-spacer-5: '""'
+  overview-spacer-6: '""'
+  overview-category-limit: "2"
+  overview-content: |-
+    html(
+      "<div class='category-overview-content'>" +
+
+        if(
+          formula.CategoryRelation,
+          "<div class='category-overview-group-badge " +
+            if(
+              formula.CategoryRelation == "Sub Categories",
+              "group-subcategory",
+              if(
+                formula.CategoryRelation == "Category Notes",
+                "group-direct",
+                "group-indirect"
+              )
+            ) +
+            "'>" +
+            escapeHTML(formula.CategoryRelation.toString()) +
+          "</div>",
+          ""
+        ) +
+
+        "<div class='category-overview-folder'>" +
+          escapeHTML(file.folder) +
+        "</div>" +
+
+        if(
+          note.description,
+          "<div class='category-overview-description'>" +
+            escapeHTML(note.description.toString()) +
+          "</div>",
+          ""
+        ) +
+
+        if(
+          note.status,
+          "<span class='category-overview-status'>" +
+            escapeHTML(
+              note.status.toString()
+                .replace("[[", "")
+                .replace("]]", "")
+            ) +
+          "</span>",
+          ""
+        ) +
+
+        if(
+          note.categories,
+          "<div class='category-overview-categories'>" +
+
+            list(note.categories)
+              .slice(0, formula["overview-category-limit"])
+              .map(
+                "<span class='category-overview-tag'>" +
+                  escapeHTML(
+                    value.toString()
+                      .replace("[[", "")
+                      .replace("]]", "")
+                  ) +
+                "</span>"
+              ).join("") +
+
+            if(
+              list(note.categories).length >
+                formula["overview-category-limit"],
+
+              "<span class='category-overview-tag category-overview-tag-more'>" +
+                "+" +
+                (
+                  list(note.categories).length -
+                  formula["overview-category-limit"]
+                ).toString() +
+              "</span>",
+
+              ""
+            ) +
+
+          "</div>",
+          ""
+        ) +
+
+      "</div>"
+    )
+properties:
+  formula.Related:
+    displayName: Related
+  formula.CategoryRelation:
+    displayName: Category Relation
+  file.name:
+    displayName: Name
+  note.tags:
+    displayName: Tags
+  note.categories:
+    displayName: Categories
+  note.status:
+    displayName: Status
+views:
+  - type: cards
+    name: Category Overview
+    filters:
+      and:
+        - file.ext == "md"
+        - file.path != this.file.path
+        - formula.CategoryRelation != null
+    groupBy:
+      property: formula.CategoryRelation
+      direction: ASC
+    groupOrder:
+      - Sub Categories
+      - Category Notes
+      - Sub Categories' Notes
+    order:
+      - file.name
+      - formula.overview-content
+      - formula.overview-spacer-1
+      - formula.overview-spacer-2
+      - formula.overview-spacer-3
+      - formula.overview-spacer-4
+      - formula.overview-spacer-5
+    image: formula.fallback-cover
+    imageAspectRatio: 0.45
+    cardSize: 210

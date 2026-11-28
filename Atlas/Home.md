@@ -12,7 +12,6 @@ parent:
 related:
 references:
 sort-order: 1
-tags:
 ---
 
 ```base

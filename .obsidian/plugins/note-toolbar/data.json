@@ -109,11 +109,24 @@
         {
           "id": "dcf89e72-f1d8-4125-a04d-fc5542ca2b20",
           "field": "folder",
-          "operator": "is",
+          "operator": "contains",
           "value": "Task"
         }
       ],
       "toolbar": "f26041a0-8b84-4654-bb2a-6907ab48ee8e"
+    },
+    {
+      "id": "abf54c90-88b1-4afe-8f51-1991bb603ae0",
+      "conjunction": "and",
+      "conditions": [
+        {
+          "id": "b6b308fd-9c30-493e-a025-c510899ffd98",
+          "field": "folder",
+          "operator": "startsWith",
+          "value": "Nexus"
+        }
+      ],
+      "toolbar": "be3cb59d-ac6b-459f-b649-fd6ecd1fe192"
     }
   ],
   "scriptingEnabled": true,
@@ -2253,77 +2266,6 @@
       "updated": "2026-10-14T08:27:58.141Z"
     },
     {
-      "uuid": "ddc6809e-1ff2-4b7b-87ea-a604ffe46c43",
-      "commandPosition": "float",
-      "customClasses": "",
-      "defaultItem": null,
-      "defaultStyles": [
-        "border",
-        "even",
-        "sticky",
-        "wide"
-      ],
-      "hasCommand": false,
-      "items": [
-        {
-          "uuid": "e1ce31b2-4ede-4fa3-90e0-f8cb4c8ef32b",
-          "icon": "lucide-calendar-days",
-          "label": "Insert Current Time",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Project/Journal/Add Daily Note",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Project/Journal/Add Daily Note.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        }
-      ],
-      "mobileStyles": [],
-      "name": "Dropdown - Journal",
-      "position": {
-        "desktop": {
-          "allViews": {
-            "position": "top"
-          }
-        },
-        "mobile": {
-          "allViews": {
-            "position": "props"
-          }
-        },
-        "tablet": {
-          "allViews": {
-            "position": "props"
-          }
-        }
-      },
-      "updated": "2026-05-12T00:36:48.503Z"
-    },
-    {
       "uuid": "f2ad6f03-923e-4844-8274-42e580d7040c",
       "commandPosition": "float",
       "customClasses": "",
@@ -2488,12 +2430,12 @@
           "tooltip": "",
           "hasCommand": false,
           "inGallery": false,
-          "link": "obsidian://new?file=Task/Inbox/Untitled",
+          "link": "Unique note creator: Create new unique note",
           "linkAttr": {
             "commandCheck": false,
-            "commandId": "",
+            "commandId": "zk-prefixer",
             "hasVars": false,
-            "type": "uri",
+            "type": "command",
             "target": "tab"
           },
           "visibility": {
@@ -2595,12 +2537,12 @@
           "tooltip": "",
           "hasCommand": false,
           "inGallery": false,
-          "link": "Templater: Insert Custom/Insert Bases Block to View Child Notes",
+          "link": "",
           "linkAttr": {
             "commandCheck": false,
             "commandId": "templater-obsidian:Assets/Template/Custom/Insert Bases Block to View Child Notes.md",
             "hasVars": false,
-            "type": "command"
+            "type": "javascript"
           },
           "visibility": {
             "desktop": {
@@ -2622,6 +2564,10 @@
               ]
             },
             "viewMode": "all"
+          },
+          "scriptConfig": {
+            "pluginFunction": "exec",
+            "sourceFile": "Assets/Scripts/insert-base-to-view-child-notes.js"
           }
         }
       ],
@@ -2644,7 +2590,7 @@
           }
         }
       },
-      "updated": "2026-09-15T00:35:56.056Z"
+      "updated": "2026-11-26T07:54:59.437Z"
     },
     {
       "uuid": "aa7b6c98-6734-4759-b2c3-81feffb41dba",
@@ -2696,78 +2642,6 @@
         },
         {
           "uuid": "e0257b92-4af2-4345-a89d-53f2d1faf2d0",
-          "icon": "",
-          "label": "",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "",
-            "hasVars": false,
-            "type": "separator"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "ec0cb119-ccdb-4701-ab24-b0b984f520a5",
-          "icon": "lucide-pencil-line",
-          "label": "Title",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Properties/Change Note Name",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Properties/Change Note Name.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "cec4b9dd-6912-45ff-ab4c-c5c71d89800b",
           "icon": "",
           "label": "",
           "tooltip": "",
@@ -2956,7 +2830,7 @@
           },
           "scriptConfig": {
             "pluginFunction": "evaluate",
-            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"auto\"; // \"auto\" | \"all\"\n  const PROPERTY = \"parent\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
+            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"all\"; // \"auto\" | \"all\"\n  const PROPERTY = \"parent\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
           }
         },
         {
@@ -2997,7 +2871,7 @@
           },
           "scriptConfig": {
             "pluginFunction": "evaluate",
-            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"auto\"; // \"auto\" | \"all\"\n  const PROPERTY = \"related\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
+            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"all\"; // \"auto\" | \"all\"\n  const PROPERTY = \"related\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
           }
         },
         {
@@ -3038,7 +2912,7 @@
           },
           "scriptConfig": {
             "pluginFunction": "evaluate",
-            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"auto\"; // \"auto\" | \"all\"\n  const PROPERTY = \"references\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
+            "expression": "\n/*\n * Note Toolbar — Manage References v2.1\n * 保留 Markdown 連結名稱、避免重複網址、\n * Vault Autocomplete、Heading 分組\n */\n(async () => {\n  const app = ntb.app;\n  const { Modal, Setting, Notice } = ntb.o;\n  const file = app.workspace.getActiveFile();\n\n  const SCAN_MODE = \"all\"; // \"auto\" | \"all\"\n  const PROPERTY = \"references\";\n  const MAX_SUGGESTIONS = 8;\n\n  if (!file || file.extension !== \"md\") {\n    new Notice(\"請先開啟 Markdown 筆記\");\n    return;\n  }\n\n  // ===== 連結識別 =====\n\n  const isMarkdownUrl = (value) =>\n    /^\\[[^\\]\\n]+\\]\\(https?:\\/\\/[^\\s)]+\\)$/.test(value);\n\n  // 裸網址與 Markdown 連結使用相同的識別 Key\n  const identity = (value) => {\n    const md = value.match(\n      /^\\[[^\\]\\n]+\\]\\((https?:\\/\\/[^\\s)]+)\\)$/\n    );\n    if (md) return `url:${md[1]}`;\n\n    if (/^https?:\\/\\/\\S+$/.test(value)) {\n      return `url:${value}`;\n    }\n\n    const wiki = value.match(/^\\[\\[([^\\]\\n]+)\\]\\]$/);\n    if (wiki) {\n      return `wiki:${wiki[1].split(\"|\")[0].trim()}`;\n    }\n\n    return `text:${value}`;\n  };\n\n  const isRefHeading = (title) => {\n    const name = title\n      .replace(/^\\s*\\d+\\s*[｜|.、:：-]\\s*/, \"\")\n      .replace(/\\s+#+\\s*$/, \"\")\n      .trim()\n      .toLowerCase();\n\n    return /^(參考資料|參考文獻|參考文件|參考連結|資料來源|來源與參考|引用資料|延伸閱讀|相關連結|references?|sources?|bibliography|further reading)$/.test(name);\n  };\n\n  // ===== 掃描筆記 =====\n\n  const markdown = await app.vault.cachedRead(file);\n  const body = markdown.replace(\n    /^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/,\n    \"\"\n  );\n  const lines = body.split(/\\r?\\n/);\n\n  const hasRefHeading = lines.some((line) => {\n    const h = line.match(/^\\s{0,3}(#{1,6})\\s+(.+)$/);\n    return h && isRefHeading(h[2]);\n  });\n\n  const referenceOnly =\n    SCAN_MODE === \"auto\" && hasRefHeading;\n\n  const groups = new Map();\n  const candidates = new Map();\n\n  const addCandidate = (\n    value, label, heading, type, inReferences\n  ) => {\n    value = value.trim();\n    if (!value) return;\n\n    const key = identity(value);\n    const old = candidates.get(key);\n\n    if (old) {\n      // 相同 URL 優先保留 [名稱](URL)\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(old.value)\n      ) {\n        old.value = value;\n        old.label = label;\n      }\n\n      old.inReferences ||= inReferences;\n      return;\n    }\n\n    const item = {\n      key, value, label, heading, type, inReferences\n    };\n\n    candidates.set(key, item);\n\n    if (!groups.has(heading)) {\n      groups.set(heading, []);\n    }\n\n    groups.get(heading).push(item);\n  };\n\n  let heading = \"未分類\";\n  let refLevel = null;\n  let fenceChar = null;\n  let fenceLength = 0;\n\n  const markdownUrlRegex =\n    /(!?)\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s)]+)\\)/g;\n\n  for (const raw of lines) {\n    const fence = raw.match(\n      /^\\s{0,3}(`{3,}|~{3,})/\n    );\n\n    if (fence) {\n      const token = fence[1];\n\n      if (!fenceChar) {\n        fenceChar = token[0];\n        fenceLength = token.length;\n      } else if (\n        token[0] === fenceChar &&\n        token.length >= fenceLength\n      ) {\n        fenceChar = null;\n        fenceLength = 0;\n      }\n\n      continue;\n    }\n\n    if (fenceChar) continue;\n\n    const h = raw.match(\n      /^\\s{0,3}(#{1,6})\\s+(.+?)\\s*#*\\s*$/\n    );\n\n    if (h) {\n      const level = h[1].length;\n      heading = h[2].trim();\n\n      if (isRefHeading(heading)) {\n        refLevel = level;\n      } else if (\n        refLevel !== null &&\n        level <= refLevel\n      ) {\n        refLevel = null;\n      }\n\n      continue;\n    }\n\n    if (referenceOnly && refLevel === null) {\n      continue;\n    }\n\n    const line = raw.replace(/`+[^`\\n]*`+/g, \"\");\n\n    const groupName =\n      /^\\s*\\[\\^[^\\]]+\\]:/.test(line)\n        ? \"註腳來源\"\n        : heading;\n\n    const inReferences = refLevel !== null;\n\n    // ===== Wikilink =====\n\n    for (const m of line.matchAll(\n      /(!?)\\[\\[([^\\]\\n]+)\\]\\]/g\n    )) {\n      if (m[1]) continue;\n\n      const [target, alias] = m[2].split(\n        /\\|(.+)/, 2\n      );\n\n      if (target.trim()) {\n        addCandidate(\n          `[[${target.trim()}]]`,\n          alias?.trim() || target.trim(),\n          groupName,\n          \"wiki\",\n          inReferences\n        );\n      }\n    }\n\n    // ===== Markdown URL =====\n    // 保留完整 [名稱](URL)\n\n    for (const m of line.matchAll(markdownUrlRegex)) {\n      if (m[1]) continue;\n\n      addCandidate(\n        m[0],\n        m[2],\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n\n    // ===== 純文字 URL =====\n    // 排除已擷取的 Markdown 連結\n\n    const plainLine = line.replace(\n      markdownUrlRegex, \" \"\n    );\n\n    for (const m of plainLine.matchAll(\n      /https?:\\/\\/[^\\s<>\\])]+/g\n    )) {\n      const url = m[0].replace(\n        /[.,;!?，。；]+$/, \"\"\n      );\n\n      addCandidate(\n        url,\n        url,\n        groupName,\n        \"url\",\n        inReferences\n      );\n    }\n  }\n\n  // ===== 既有 references =====\n\n  const fm = app.metadataCache\n    .getFileCache(file)?.frontmatter;\n\n  const rawReferences = fm?.[PROPERTY];\n\n  const existing = (\n    Array.isArray(rawReferences)\n      ? rawReferences\n      : rawReferences\n        ? [rawReferences]\n        : []\n  )\n    .map(String)\n    .map((v) => v.trim())\n    .filter(Boolean);\n\n  for (const value of existing) {\n    const key = identity(value);\n\n    if (!candidates.has(key)) {\n      addCandidate(\n        value,\n        value,\n        \"原有 references（本文未找到）\",\n        \"existing\",\n        false\n      );\n    } else if (\n      isMarkdownUrl(value) &&\n      !isMarkdownUrl(candidates.get(key).value)\n    ) {\n      const item = candidates.get(key);\n      item.value = value;\n      item.label = value.match(\n        /^\\[([^\\]]+)\\]/\n      )[1];\n    }\n  }\n\n  const selected = new Set(existing.map(identity));\n  const manual = new Map();\n\n  const allFiles = app.vault\n    .getFiles()\n    .filter((f) => f.path !== file.path);\n\n  const toWiki = (target) =>\n    `[[${app.metadataCache.fileToLinktext(\n      target, file.path, true\n    )}]]`;\n\n  // ===== Modal =====\n\n  const modal = new Modal(app);\n  modal.setTitle(\"管理 references\");\n\n  modal.contentEl.createEl(\"p\", {\n    text: referenceOnly\n      ? \"已掃描參考資料章節；也可以手動加入網址或 Vault 檔案。\"\n      : \"已掃描全文；也可以手動加入網址或 Vault 檔案。\"\n  });\n\n  const tools = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  const recommend = tools.createEl(\"button\", {\n    text: \"勾選建議來源\"\n  });\n\n  const clear = tools.createEl(\"button\", {\n    text: \"取消全部勾選\"\n  });\n\n  const counter = modal.contentEl.createEl(\"p\");\n  counter.style.color = \"var(--text-muted)\";\n\n  const toggleMap = new Map();\n\n  const updateCount = () => {\n    counter.setText(\n      `已勾選 ${selected.size + manual.size} 項`\n    );\n  };\n\n  const refresh = () => {\n    for (const [key, toggle] of toggleMap) {\n      toggle.setValue(selected.has(key));\n    }\n    updateCount();\n  };\n\n  recommend.onclick = () => {\n    for (const item of candidates.values()) {\n      const attachment =\n        /\\.(pdf|png|jpe?g|gif|webp|svg|zip)(?:[#?\\]]|$)/i\n          .test(item.value);\n\n      const tool =\n        /(工具|檢測|下載|tools?)/i\n          .test(item.heading);\n\n      const sourceNote =\n        item.type === \"wiki\" &&\n        /^\\[\\[(CLIP｜|NOTE｜)/.test(item.value);\n\n      if (\n        item.inReferences &&\n        !attachment &&\n        !tool &&\n        (item.type === \"url\" || sourceNote)\n      ) {\n        selected.add(item.key);\n      }\n    }\n\n    refresh();\n  };\n\n  // ===== 掃描來源清單 =====\n\n  const foundList = modal.contentEl.createDiv();\n\n  Object.assign(foundList.style, {\n    maxHeight: \"36vh\",\n    overflowY: \"auto\",\n    paddingRight: \"6px\"\n  });\n\n  for (const [name, items] of groups) {\n    // Heading 獨立一行\n    foundList.createEl(\"h4\", { text: name });\n\n    for (const item of items) {\n      new Setting(foundList)\n        .setName(item.label)\n        .setDesc(item.value)\n        .addToggle((toggle) => {\n          toggleMap.set(item.key, toggle);\n          toggle.setValue(\n            selected.has(item.key)\n          );\n\n          toggle.onChange((on) => {\n            if (on) {\n              selected.add(item.key);\n            } else {\n              selected.delete(item.key);\n            }\n            updateCount();\n          });\n        });\n    }\n  }\n\n  if (!candidates.size) {\n    foundList.createEl(\"p\", {\n      text: \"沒有掃描到連結，可以手動新增。\"\n    });\n  }\n\n  // ===== 手動新增 =====\n\n  const section = modal.contentEl.createDiv();\n  section.style.marginTop = \"14px\";\n\n  const header = section.createDiv();\n\n  Object.assign(header.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    justifyContent: \"space-between\"\n  });\n\n  header.createEl(\"h4\", { text: \"手動新增\" });\n\n  const plus = header.createEl(\"button\", {\n    text: \"+\"\n  });\n\n  plus.title = \"搜尋 Vault 檔案或貼上網址\";\n\n  const manualList = section.createDiv();\n  const inputArea = section.createDiv();\n\n  Object.assign(inputArea.style, {\n    position: \"relative\",\n    marginTop: \"8px\"\n  });\n\n  const inputRow = inputArea.createDiv();\n\n  Object.assign(inputRow.style, {\n    display: \"flex\",\n    alignItems: \"center\",\n    gap: \"8px\"\n  });\n\n  const input = inputRow.createEl(\"input\");\n  input.type = \"text\";\n  input.placeholder =\n    \"搜尋 Vault 檔案或貼上 [名稱](網址)…\";\n\n  Object.assign(input.style, {\n    flex: \"1\",\n    minWidth: \"0\"\n  });\n\n  const addButton = inputRow.createEl(\"button\", {\n    text: \"加入\"\n  });\n\n  const dropdown = inputArea.createDiv();\n\n  Object.assign(dropdown.style, {\n    display: \"none\",\n    position: \"absolute\",\n    bottom: \"100%\",\n    left: \"0\",\n    right: \"0\",\n    zIndex: \"30\",\n    maxHeight: \"240px\",\n    overflowY: \"auto\",\n    border: \"1px solid var(--background-modifier-border)\",\n    background: \"var(--background-primary)\",\n    borderRadius: \"8px\",\n    boxShadow: \"var(--shadow-s)\"\n  });\n\n  function renderManual() {\n    manualList.empty();\n\n    for (const [key, value] of manual) {\n      const row = manualList.createDiv();\n\n      Object.assign(row.style, {\n        display: \"flex\",\n        alignItems: \"center\",\n        justifyContent: \"space-between\",\n        gap: \"12px\",\n        padding: \"10px 2px\",\n        borderBottom:\n          \"1px solid var(--background-modifier-border)\"\n      });\n\n      const label = row.createDiv();\n\n      Object.assign(label.style, {\n        minWidth: \"0\",\n        overflowWrap: \"anywhere\"\n      });\n\n      const display = isMarkdownUrl(value)\n        ? value.match(/^\\[([^\\]]+)\\]/)[1]\n        : value.startsWith(\"[[\")\n          ? value.slice(2, -2)\n              .split(\"|\")[0]\n              .split(\"/\").pop()\n          : value;\n\n      label.createEl(\"div\", { text: display });\n\n      if (display !== value) {\n        const detail = label.createEl(\"small\", {\n          text: value\n        });\n        detail.style.color = \"var(--text-muted)\";\n      }\n\n      const remove = row.createEl(\"button\", {\n        text: \"×\"\n      });\n\n      remove.title = \"移除此項\";\n\n      remove.onclick = () => {\n        manual.delete(key);\n        renderManual();\n        updateCount();\n      };\n    }\n  }\n\n  clear.onclick = () => {\n    selected.clear();\n    manual.clear();\n    renderManual();\n    refresh();\n  };\n\n  // ===== Vault Autocomplete =====\n\n  const getMatches = (text) => {\n    const q = text\n      .toLowerCase()\n      .replace(/^\\[\\[/, \"\")\n      .replace(/\\]\\]$/, \"\")\n      .trim();\n\n    if (\n      !q ||\n      /^https?:\\/\\//.test(q) ||\n      isMarkdownUrl(text)\n    ) {\n      return [];\n    }\n\n    return allFiles\n      .map((f) => {\n        const base = f.basename.toLowerCase();\n        const name = f.name.toLowerCase();\n        const path = f.path.toLowerCase();\n\n        const score =\n          base === q || name === q || path === q\n            ? 0\n            : base.startsWith(q) ? 1\n            : name.startsWith(q) ? 2\n            : base.includes(q) ? 3\n            : path.includes(q) ? 4\n            : 99;\n\n        return { f, score };\n      })\n      .filter((x) => x.score < 99)\n      .sort(\n        (a, b) =>\n          a.score - b.score ||\n          a.f.path.localeCompare(b.f.path)\n      )\n      .slice(0, MAX_SUGGESTIONS)\n      .map((x) => x.f);\n  };\n\n  let matches = [];\n  let active = 0;\n\n  const hideDropdown = () => {\n    dropdown.style.display = \"none\";\n  };\n\n  const addValue = (text) => {\n    const value = text.trim();\n    if (!value) return;\n\n    const key = identity(value);\n\n    if (candidates.has(key)) {\n      const item = candidates.get(key);\n\n      if (\n        isMarkdownUrl(value) &&\n        !isMarkdownUrl(item.value)\n      ) {\n        item.value = value;\n      }\n\n      selected.add(key);\n      refresh();\n\n      new Notice(\n        \"來源已在上方清單中，已勾選\"\n      );\n    } else if (!manual.has(key)) {\n      manual.set(key, value);\n      renderManual();\n      updateCount();\n    } else {\n      // 相同 URL 可改用新的 Markdown 名稱\n      if (isMarkdownUrl(value)) {\n        manual.set(key, value);\n      }\n\n      renderManual();\n    }\n\n    input.value = \"\";\n    matches = [];\n    hideDropdown();\n    input.focus();\n  };\n\n  const renderSuggestions = () => {\n    dropdown.empty();\n\n    if (!matches.length) {\n      hideDropdown();\n      return;\n    }\n\n    dropdown.style.display = \"block\";\n\n    matches.forEach((target, i) => {\n      const option = dropdown.createEl(\"button\");\n      option.type = \"button\";\n\n      Object.assign(option.style, {\n        display: \"block\",\n        width: \"100%\",\n        textAlign: \"left\",\n        height: \"auto\",\n        padding: \"8px 12px\",\n        whiteSpace: \"normal\",\n        border: \"none\",\n        borderRadius: \"0\",\n        boxShadow: \"none\",\n        background:\n          i === active\n            ? \"var(--background-modifier-hover)\"\n            : \"transparent\"\n      });\n\n      option.createEl(\"div\", {\n        text: target.name\n      });\n\n      const path = option.createEl(\"small\", {\n        text: target.path\n      });\n\n      path.style.color = \"var(--text-muted)\";\n\n      option.addEventListener(\"mouseenter\", () => {\n        active = i;\n\n        for (const [index, element] of\n          [...dropdown.children].entries()) {\n          element.style.background =\n            index === active\n              ? \"var(--background-modifier-hover)\"\n              : \"transparent\";\n        }\n      });\n\n      option.addEventListener(\"mousedown\", (event) => {\n        event.preventDefault();\n        addValue(toWiki(target));\n      });\n    });\n  };\n\n  const updateSuggestions = () => {\n    matches = getMatches(input.value);\n    active = 0;\n    renderSuggestions();\n  };\n\n  input.addEventListener(\"input\", updateSuggestions);\n  input.addEventListener(\"blur\", hideDropdown);\n\n  plus.onclick = () => {\n    input.focus();\n    updateSuggestions();\n  };\n\n  // ===== 輸入提交 =====\n\n  const submitInput = () => {\n    const text = input.value.trim();\n    if (!text) return;\n\n    // 保留完整 Markdown 連結\n    if (\n      isMarkdownUrl(text) ||\n      /^https?:\\/\\/\\S+$/.test(text) ||\n      /^\\[\\[[^\\]\\n]+\\]\\]$/.test(text)\n    ) {\n      addValue(text);\n    } else if (matches.length) {\n      addValue(toWiki(matches[active]));\n    } else {\n      new Notice(\n        \"請選擇 Vault 檔案，或輸入 URL / [名稱](URL) / [[連結]]\"\n      );\n    }\n  };\n\n  addButton.onclick = submitInput;\n\n  input.addEventListener(\"keydown\", (event) => {\n    if (\n      event.key === \"ArrowDown\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active = (active + 1) % matches.length;\n      renderSuggestions();\n    } else if (\n      event.key === \"ArrowUp\" &&\n      matches.length\n    ) {\n      event.preventDefault();\n      active =\n        (active + matches.length - 1) %\n        matches.length;\n      renderSuggestions();\n    } else if (event.key === \"Enter\") {\n      event.preventDefault();\n      submitInput();\n    } else if (\n      event.key === \"Escape\" &&\n      dropdown.style.display !== \"none\"\n    ) {\n      event.preventDefault();\n      event.stopPropagation();\n      matches = [];\n      hideDropdown();\n    }\n  });\n\n  // ===== 儲存 =====\n\n  const footer = modal.contentEl.createDiv({\n    cls: \"modal-button-container\"\n  });\n\n  footer.createEl(\"button\", {\n    text: \"取消\"\n  }).onclick = () => modal.close();\n\n  const save = footer.createEl(\"button\", {\n    text: \"更新 references\",\n    cls: \"mod-cta\"\n  });\n\n  save.onclick = async () => {\n    save.disabled = true;\n\n    try {\n      const values = [\n        ...[...selected]\n          .map((key) => candidates.get(key)?.value)\n          .filter(Boolean),\n        ...manual.values()\n      ];\n\n      await app.fileManager.processFrontMatter(\n        file,\n        (frontmatter) => {\n          frontmatter[PROPERTY] = values;\n        }\n      );\n\n      modal.close();\n\n      new Notice(\n        `references 已更新（${values.length} 筆）`\n      );\n    } catch (error) {\n      console.error(\"Manage References\", error);\n      new Notice(\"更新失敗，請查看開發者主控台\");\n      save.disabled = false;\n    }\n  };\n\n  renderManual();\n  updateCount();\n  modal.open();\n})();\n"
           }
         }
       ],
@@ -3061,295 +2935,7 @@
           }
         }
       },
-      "updated": "2026-11-17T04:30:42.367Z"
-    },
-    {
-      "uuid": "d4085830-fd38-41bb-9c62-a90f5d090811",
-      "commandPosition": "float",
-      "customClasses": "",
-      "defaultItem": null,
-      "defaultStyles": [
-        "sticky",
-        "border",
-        "even",
-        "tab"
-      ],
-      "hasCommand": false,
-      "items": [
-        {
-          "uuid": "c70da31f-6859-4f17-8fb3-a8f71745ce73",
-          "icon": "lucide-plus",
-          "label": "Add New Task",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:create-Assets/Template/Task/Add New Task.md",
-            "hasVars": false,
-            "type": "command",
-            "target": "tab"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "c887a959-d75a-4edd-b5a0-e4422ee50750",
-          "icon": "",
-          "label": "",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "",
-            "hasVars": false,
-            "type": "separator"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "c8b8a246-f2db-417b-8eb8-2dc63ffc89a9",
-          "icon": "lucide-power",
-          "label": "Start Task",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Task/Mark as In Progess",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Task/Mark as In Progess.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "ebda3be1-ee4d-4097-94c2-667cac629f53",
-          "icon": "lucide-check",
-          "label": "Complete Task",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Task/Mark as Completed",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Task/Mark as Completed.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "c95c5e04-817d-4876-bb7c-47acbbe3623b",
-          "icon": "lucide-x",
-          "label": "Cancel Task",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Task/Mark as Cancelled",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Task/Mark as Cancelled.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "e8d73e71-fed2-4690-9969-838645c62807",
-          "icon": "",
-          "label": "",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "",
-            "hasVars": false,
-            "type": "separator"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        },
-        {
-          "uuid": "ea2e52fa-e6d6-4fc8-85f8-791b12ff1e39",
-          "icon": "lucide-archive",
-          "label": "Archive Task",
-          "tooltip": "",
-          "hasCommand": false,
-          "inGallery": false,
-          "link": "Templater: Insert Task/Archive Task",
-          "linkAttr": {
-            "commandCheck": false,
-            "commandId": "templater-obsidian:Assets/Template/Task/Archive Task.md",
-            "hasVars": false,
-            "type": "command"
-          },
-          "visibility": {
-            "desktop": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "mobile": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "tablet": {
-              "components": [
-                "icon",
-                "label"
-              ]
-            },
-            "viewMode": "all"
-          }
-        }
-      ],
-      "mobileStyles": [],
-      "name": "Dropdown - Task",
-      "position": {
-        "desktop": {
-          "allViews": {
-            "position": "top"
-          }
-        },
-        "mobile": {
-          "allViews": {
-            "position": "props"
-          }
-        },
-        "tablet": {
-          "allViews": {
-            "position": "props"
-          }
-        }
-      },
-      "updated": "2026-08-17T02:22:49.841Z"
+      "updated": "2026-11-26T07:19:54.787Z"
     },
     {
       "uuid": "defaa80e-dacd-4588-88d4-173e1d48f594",
@@ -3437,18 +3023,18 @@
           }
         },
         {
-          "uuid": "d198f097-9d0f-4d4b-981f-3a5800aa255d",
-          "icon": "lucide-menu",
-          "label": "More",
+          "uuid": "dbdfca66-3183-47f7-a4a8-fd093a7462a0",
+          "icon": "lucide-clock-plus",
+          "label": "Insert Current Time",
           "tooltip": "",
           "hasCommand": false,
           "inGallery": false,
-          "link": "ddc6809e-1ff2-4b7b-87ea-a604ffe46c43",
+          "link": "",
           "linkAttr": {
             "commandCheck": false,
             "commandId": "",
             "hasVars": false,
-            "type": "menu"
+            "type": "javascript"
           },
           "visibility": {
             "desktop": {
@@ -3470,6 +3056,10 @@
               ]
             },
             "viewMode": "all"
+          },
+          "scriptConfig": {
+            "pluginFunction": "exec",
+            "sourceFile": "Assets/Scripts/insert-time-heading.js"
           }
         }
       ],
@@ -3492,7 +3082,154 @@
           }
         }
       },
-      "updated": "2026-05-26T09:13:26.566Z"
+      "updated": "2026-11-26T07:07:42.329Z"
+    },
+    {
+      "uuid": "be3cb59d-ac6b-459f-b649-fd6ecd1fe192",
+      "commandPosition": "float",
+      "customClasses": "",
+      "defaultItem": null,
+      "defaultStyles": [
+        "border",
+        "even",
+        "sticky",
+        "wide"
+      ],
+      "hasCommand": false,
+      "items": [
+        {
+          "uuid": "e187d563-f1e3-40a0-99c3-7e7707b43f52",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "f9699892-1fbd-4575-bcb3-79a4b54b771d",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "group"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c37e5e37-a253-4d76-817b-85c859cc8cd1",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e8d0aa96-778e-402e-a45f-bce60b632338",
+          "icon": "lucide-layers-plus",
+          "label": "",
+          "tooltip": "Insert Category View",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "obsidian://new?path={{encode:vault_path}}%2F{{encode:file_path}}&append=true&content=%21%5B%5BCategory%20Information%20Board.base%23Category%20Overview%5D%5D",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "uri"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          },
+          "scriptConfig": {
+            "pluginFunction": "exec",
+            "sourceFile": "Assets/Scripts/insert-time-heading.js"
+          }
+        }
+      ],
+      "mobileStyles": [],
+      "name": "Toolbar - Nexus",
+      "position": {
+        "desktop": {
+          "allViews": {
+            "position": "top"
+          }
+        },
+        "mobile": {
+          "allViews": {
+            "position": "fabl"
+          }
+        },
+        "tablet": {
+          "allViews": {
+            "position": "fabl"
+          }
+        }
+      },
+      "updated": "2026-11-28T12:30:53.566Z"
     },
     {
       "uuid": "be9d94d7-0cc7-4857-aa58-8822dd0e2163",
@@ -3723,18 +3460,18 @@
           }
         },
         {
-          "uuid": "cd7f1b74-4ac8-496f-96c3-55b432f4d1c1",
-          "icon": "lucide-menu",
-          "label": "More",
-          "tooltip": "",
+          "uuid": "ffa8c7cc-319a-4161-a0d4-e677090443ec",
+          "icon": "lucide-clipboard-pen",
+          "label": "{{js: return (ntb.getProperty(\"task-status\") || \"Update Task Status\").replace(/^\\[\\[|\\]\\]$/g, \"\")}}",
+          "tooltip": "Update Task Status",
           "hasCommand": false,
           "inGallery": false,
-          "link": "d4085830-fd38-41bb-9c62-a90f5d090811",
+          "link": "",
           "linkAttr": {
             "commandCheck": false,
             "commandId": "",
             "hasVars": false,
-            "type": "menu"
+            "type": "javascript"
           },
           "visibility": {
             "desktop": {
@@ -3756,6 +3493,10 @@
               ]
             },
             "viewMode": "all"
+          },
+          "scriptConfig": {
+            "pluginFunction": "exec",
+            "sourceFile": "Assets/Scripts/update-task-status.js"
           }
         }
       ],
@@ -3778,7 +3519,7 @@
           }
         }
       },
-      "updated": "2026-05-26T09:13:43.231Z"
+      "updated": "2026-11-26T04:24:55.585Z"
     }
   ],
   "version": 20260812.1,

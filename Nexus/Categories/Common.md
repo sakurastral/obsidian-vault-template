@@ -14,6 +14,4 @@ references:
 tags:
 ---
 
-![[Category Information Board.base#All Sub Categories]]
-
-![[Category Information Board.base#All]]
+![[Category Information Board.base#Category Overview]]

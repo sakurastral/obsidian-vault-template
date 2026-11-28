@@ -1,5 +1,5 @@
 {
   "format": "YYYY-MM-DD",
   "folder": "Journal",
-  "template": "Assets/Template/Journal/Add Daily Note.md"
+  "template": "Assets/Template/Files/Add Daily Note.md"
 }

@@ -2,7 +2,7 @@
 title: Cover Management
 banner: "[[default-banner.png]]"
 created: 2026-05-04T15:07:43+08:00
-modified: 2026-09-06T15:23:14+08:00
+modified: 2026-11-06T15:19:45+08:00
 aliases:
 description:
 categories:
@@ -11,8 +11,7 @@ status: "[[Path]]"
 parent:
 related:
 references:
-sort-order: 9
-tags:
+sort-order: 10
 ---
 
 ```base

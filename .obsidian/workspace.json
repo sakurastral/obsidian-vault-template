@@ -293,7 +293,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "templater-obsidian:Templater": true,
+      "zk-prefixer:Create new unique note": true,
       "daily-notes:Open today's daily note": true,
       "bases:Create new base": true,
       "switcher:Open quick switcher": true,
@@ -303,12 +303,12 @@
       "command-palette:Open command palette": true,
       "workspaces:Manage workspace layouts": true,
       "calendar-note-view:Open Sidebar Calendar": false,
-      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "pexels-banner:🚩 Pixel Banner Menu": true,
       "notebook-navigator:Notebook Navigator": false,
       "mediaviewer:Open media viewer": false
     }
   },
-  "active": "3df60d295b37115c",
+  "active": "651c9aea4bb5d838",
   "lastOpenFiles": [
     "Atlas/Journal Management.md",
     "Atlas/Home.md",

@@ -2,7 +2,7 @@
 title: Banner Management
 banner: "[[default-banner.png]]"
 created: 2026-05-04T15:07:43+08:00
-modified: 2026-10-27T14:51:05+08:00
+modified: 2026-11-06T15:19:45+08:00
 aliases:
 description:
 categories:
@@ -12,7 +12,6 @@ parent:
 related:
 references:
 sort-order: 9
-tags:
 ---
 
 ```base
@@ -76,6 +75,8 @@ views:
       - file.name
       - banner
     sort:
+      - property: banner
+        direction: ASC
       - property: file.folder
         direction: DESC
   - type: table

@@ -1,0 +1,3 @@
+---
+banner: "[[default-banner.png]]"
+---
