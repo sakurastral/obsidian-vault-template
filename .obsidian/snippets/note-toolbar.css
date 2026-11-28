@@ -49,10 +49,3 @@
 .callout[data-callout="note-toolbar"][data-callout-metadata*="remove-link-icon"] {
   --march-link-icon-size: 0;
 }
-
-/* 
-
-> [!note-toolbar|button-danger-large-remove-link-icon]
-> - [Reset Vault Timestamps]()<data data-javascript="exec" data-src="Scripts/Note Toolbar/reset-vault-timestamps.js"/>
-
-*/

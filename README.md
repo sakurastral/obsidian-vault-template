@@ -2,7 +2,7 @@
 title: README
 banner:
 created: 2026-01-17T22:37:24+08:00
-modified: 2026-10-18T12:41:31+08:00
+modified: 2026-11-28T23:46:54+08:00
 aliases:
 description:
 categories:
@@ -25,7 +25,8 @@ This is an Obsidian vault.
 > [!info]- Reset Vault Timestamps
 > The example notes in this vault contain predefined `created` and `modified` timestamps.
 > Use the button below to reset these timestamps to the current date and time.
->> [!note-toolbar|button]
+>
+>> [!note-toolbar|button-danger-large-remove-link-icon]
 > > - [Reset Vault Timestamps]()<data data-javascript="exec" data-src="Scripts/Note Toolbar/reset-vault-timestamps.js"/>
 >
 >  **Warning:** This operation overwrites existing timestamps. It is intended for initializing a fresh copy of the template vault. Back up your vault before proceeding.

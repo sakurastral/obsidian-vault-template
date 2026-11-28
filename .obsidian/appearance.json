@@ -5,7 +5,9 @@
   "cssTheme": "March",
   "enabledCssSnippets": [
     "notebook-navigator",
-    "property-panels"
+    "property-panels",
+    "note-toolbar",
+    "bases-category-view"
   ],
   "accentColor": "#45b0a9",
   "nativeMenus": false,
