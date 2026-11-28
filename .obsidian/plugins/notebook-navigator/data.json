@@ -298,55 +298,30 @@
       ],
       "navRainbow": {
         "mode": "none",
-        "balanceHueLuminance": true,
-        "separateThemeColors": false,
+        "intensity": 100,
         "shortcuts": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "recent": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "folders": {
-          "enabled": true,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "rainbow",
           "scope": "root"
         },
         "tags": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         },
         "properties": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         }
       }
     }
   ],
   "vaultProfile": "default",
+  "navRainbowThemes": [],
   "vaultTitle": "navigation",
   "syncModes": {
     "vaultProfile": "synced",
@@ -465,7 +440,6 @@
   "showSectionIcons": true,
   "showShortcuts": true,
   "shortcutBadgeDisplay": "index",
-  "skipAutoScroll": false,
   "showRecentNotes": false,
   "hideRecentNotes": "none",
   "pinRecentNotesWithShortcuts": false,
@@ -484,6 +458,7 @@
   "folderNoteOpenLocation": "current-tab",
   "showNearestFolderNoteInSidebar": true,
   "showTags": false,
+  "tagSource": "all",
   "showTagIcons": true,
   "showAllTagsFolder": true,
   "showUntagged": true,
