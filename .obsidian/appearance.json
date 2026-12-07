@@ -14,5 +14,6 @@
   "showViewHeader": true,
   "interfaceFontFamily": "",
   "monospaceFontFamily": "Menlo,Consolas",
-  "textFontFamily": ""
+  "textFontFamily": "",
+  "showRibbon": true
 }

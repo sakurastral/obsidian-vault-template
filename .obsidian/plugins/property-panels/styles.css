@@ -581,6 +581,10 @@ settings:
     format: px
 */
 .property-panels-root { margin: var(--property-panels-panel-gap, 12px) 0; }
+/* Keep the native named text/backlinks tracks while allowing extra panel rows. */
+.markdown-source-view .cm-sizer.has-backlinks[data-property-panels-grid]:has(> .property-panels-root) {
+  grid-template-rows: var(--property-panels-editor-grid-rows) !important;
+}
 .property-panels-panel {
   background: var(--property-panels-background-choice, transparent);
   border-color: var(--property-panels-border-color-choice, var(--background-modifier-border));

@@ -95,6 +95,7 @@
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
+                "propertiesDisplay": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -308,7 +309,7 @@
       "mediaviewer:Open media viewer": false
     }
   },
-  "active": "651c9aea4bb5d838",
+  "active": "3df60d295b37115c",
   "lastOpenFiles": [
     "Atlas/Journal Management.md",
     "Atlas/Home.md",
