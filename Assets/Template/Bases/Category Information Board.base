@@ -28,7 +28,7 @@ formulas:
     if(
       note.cover,
       note.cover,
-      link("Deck.gl-1759220093779.png")
+      link("default-banner.png")
     )
   overview-spacer-1: '""'
   overview-spacer-2: '""'
@@ -157,5 +157,5 @@ views:
       - formula.overview-spacer-4
       - formula.overview-spacer-5
     image: formula.fallback-cover
-    imageAspectRatio: 0.45
+    imageAspectRatio: 0.55
     cardSize: 210

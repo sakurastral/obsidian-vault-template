@@ -18,6 +18,7 @@
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
+                "propertiesDisplay": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -311,9 +312,9 @@
   },
   "active": "3df60d295b37115c",
   "lastOpenFiles": [
-    "Atlas/Journal Management.md",
     "Atlas/Home.md",
     "README.md",
+    "Atlas/Journal Management.md",
     "Nexus/Status/Dove.md",
     "Assets/Template/Calendar/Add New Event.md",
     "Atlas/Task Board.md",

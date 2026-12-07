@@ -1,6 +1,6 @@
 ---
 title: Category Management
-banner:
+banner: "[[default-banner.png]]"
 created: 2026-11-28T22:14:39+08:00
 modified: 2026-11-28T22:36:18+08:00
 aliases:

@@ -53,5 +53,6 @@
   "showInlineTitle": false,
   "propertiesInDocument": "hidden",
   "userIgnoreFilters": null,
-  "newFileFolderPath": "Inbox"
+  "newFileFolderPath": "Inbox",
+  "newFileTemplate": "Assets/Template/Files/Add New Note.md"
 }
