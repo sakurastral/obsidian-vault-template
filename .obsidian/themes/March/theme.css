@@ -1992,12 +1992,20 @@ body {
   --callout-padding: 0rem;
   --callout-title-padding: 0.8rem;
   --callout-content-padding: 0.8rem;
+  --callout-content-background: var(--background-primary);
+}
+body .callout {
+  background-color: color-mix(in oklch, var(--callout-color) 10%, transparent);
 }
 body .callout:has(.callout-content) .is-collapsed {
   border-bottom: none;
 }
 body .callout:has(.callout-content):not(.is-collapsed) .callout-title {
-  border-bottom: var(--callout-border-width) var(--march-callout-border-style) rgb(var(--callout-color), var(--callout-border-opacity));
+  border-bottom: var(--callout-border-width) var(--march-callout-border-style);
+  border-color: color-mix(in oklch, var(--callout-color) calc(var(--callout-border-opacity) * 100%), transparent);
+}
+body .callout-content > :first-child {
+  margin-block-start: 0;
 }
 
 /* ========================================================================== */
