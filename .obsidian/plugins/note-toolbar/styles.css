@@ -4217,6 +4217,9 @@ input[type=text].note-toolbar-setting-error,
   display: flex;
   width: 100%;
 }
+.note-toolbar-item-suggestion-container {
+  align-items: center;
+}
 .note-toolbar-tbar-suggestion-container {
   flex-direction: column;
 }
@@ -4229,6 +4232,43 @@ input[type=text].note-toolbar-setting-error,
 .note-toolbar-item-suggestion svg {
   display: block;
   margin: 0 auto;
+}
+.note-toolbar-item-suggestion-action {
+  padding-left: var(--size-4-1);
+}
+.note-toolbar-item-suggestion-action-start {
+  margin-top: var(--size-4-3);
+}
+.note-toolbar-item-suggestion-action-end {
+  margin-bottom: var(--size-4-3);
+}
+.note-toolbar-item-suggestion .setting-item-description {
+  align-self: stretch;
+}
+.note-toolbar-item-suggestion .note-toolbar-setting-tbar-preview {
+  color: var(--text-muted);
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  max-height: calc(var(--line-height-tight) * 1em);
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  position: relative;
+}
+.note-toolbar-item-suggestion .note-toolbar-setting-tbar-preview svg {
+  color: var(--text-muted);
+}
+.note-toolbar-item-suggestion-preview-fade {
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      black calc(100% - 3em),
+      transparent);
+  mask-image:
+    linear-gradient(
+      to right,
+      black calc(100% - 3em),
+      transparent);
 }
 .note-toolbar-icon-suggestion {
   align-items: center;

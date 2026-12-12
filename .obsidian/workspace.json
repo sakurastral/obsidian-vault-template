@@ -312,6 +312,9 @@
   },
   "active": "3df60d295b37115c",
   "lastOpenFiles": [
+    "Assets/Scripts/manage-gallery-property.js",
+    "Assets/Scripts/manage-cover-property.js",
+    "Assets/Scripts/manage-connection-properties.js",
     "Atlas/Home.md",
     "README.md",
     "Atlas/Journal Management.md",
@@ -343,7 +346,6 @@
     "Assets/Template/Task/Mark as Completed.md",
     "Assets/Template/Task/Mark as Cancelled.md",
     "Assets/Template/Task/Archive Task.md",
-    "Assets/Template/Task/Add New Task.md",
     "Knowledge/Archived",
     "Assets/Template/Layout",
     "Assets/Images/notes-pexels-pnw-prod-8251114.jpg",
